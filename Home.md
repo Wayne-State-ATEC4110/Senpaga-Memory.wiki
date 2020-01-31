@@ -1,6 +1,15 @@
 # Welcome
 Welcome to the Senpaga-Memory wiki! This wiki describes information about the Senpaga-Memory project.
 ## Goal
-The goal of this project provide a tool for memorization competitors, or anyone, to help better their memorization skills.
-Main features are:
-* 
+The word Senpaga means "free of price" in Esperanto.  As the name implies, the goal of this project is to provide an open-source tool for memorization competitors or anyone else in order to help them better their memorization skills.
+This program allows you memorize:
+* Playing Cards
+* Random Names
+* Random Numbers
+* Random Words
+
+In addition to this, Senpaga Memory tracks your progress by recording all of your memorization sessions.  You and a friend can both create user accounts on Senpaga Memory and challenge each other to see who is the best memorizer of the group.
+
+**Be Good and Be Free My Friends**
+
+-The Senpaga Memory Developers
