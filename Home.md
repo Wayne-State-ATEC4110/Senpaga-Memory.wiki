@@ -35,14 +35,14 @@ In addition to this, Senpaga Memory tracks your progress by recording all of you
 * [Product Backlog](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/wiki/Sprint-2:-Product-Backlog)
 
 # Sprint #3:
-* Sprint Planning (with Goal)
-* User Stories and Tasks
-* Sprint Retrospective
-* Daily Scrum Meetings per meeting
-* Software Architecture
-* Software Design
-* Unit Test
-* Product Backlog
+* [Sprint Planning (with Goal)](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/wiki/Sprint-3:-Planning)
+* [User Stories and Tasks](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/wiki/Sprint-3:-User-Stories-and-Tasks)
+* [Sprint Retrospective](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/wiki/Sprint-3:-Retrospective)
+* [Daily Scrum Meetings per meeting](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/wiki/Sprint-3:-Daily-Scrum-Meetings)
+* [Software Architecture](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/wiki/Sprint-3:-Software-Architecture)
+* [Software Design](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/wiki/Sprint-3:-Software-Design)
+* [Unit Test](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/wiki/Sprint-3:-Unit-Test)
+* [Product Backlog](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/wiki/Sprint-3:-Product-Backlog)
 
 
 
