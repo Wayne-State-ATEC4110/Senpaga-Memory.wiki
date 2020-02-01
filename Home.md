@@ -13,3 +13,36 @@ In addition to this, Senpaga Memory tracks your progress by recording all of you
 **Be Good and Be Free My Friends**
 
 -The Senpaga Memory Developers
+
+# Sprint #1:
+* Sprint Planning (with Goal)
+* User Stories and Tasks
+* Sprint Retrospective
+* Daily Scrum Meetings per meeting
+* Software Architecture
+* Software Design
+* Unit Test
+* Product Backlog
+
+# Sprint #2:
+* Sprint Planning (with Goal)
+* User Stories and Tasks
+* Sprint Retrospective
+* Daily Scrum Meetings per meeting
+* Software Architecture
+* Software Design
+* Unit Test
+* Product Backlog
+
+# Sprint #3:
+* Sprint Planning (with Goal)
+* User Stories and Tasks
+* Sprint Retrospective
+* Daily Scrum Meetings per meeting
+* Software Architecture
+* Software Design
+* Unit Test
+* Product Backlog
+
+
+
