@@ -8,3 +8,6 @@ The goal of this Sprint is to establish a firm base for our project.  From this 
 | ---- | ----- | --- | ---- | ---- | ----- | --- | --- | --- |
 | Code the Scorekeeper | Ervin | 2 | | 2 | | | | |
 | Implement the Cards Mode | Ervin | | | | | 2 | 2 | |
+
+| **Acceptance Criteria** |
+| ----------------------- |
