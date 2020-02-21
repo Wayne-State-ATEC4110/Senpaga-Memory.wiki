@@ -1,12 +1,27 @@
-**Sprint Goal**
+# **Sprint Goal**
 
 The goal of this Sprint is to establish a firm base for our project.  From this base, we will continue to build our program.  To build this firm base, our goal is to program all of the major gaming modes and to introduce some limited database capabilities.
 
-**Sprint Backlog**
+# **Sprint Backlog**
 
 | Task | Owner | Mon | Tues | Weds | Thurs | Fri | Sat | Sun |
 | ---- | ----- | --- | ---- | ---- | ----- | --- | --- | --- |
 | Code the Scorekeeper | Ervin | 2 | | 2 | | | | |
 | Implement the Cards Mode | Ervin | | | | | 2 | 2 | |
 
-**Acceptance Criteria**
+# **Acceptance Criteria**
+
+## **Ervin Colston**
+
+### Feature -> Correctness Checker and Scorer
+
+Ensure that a Senpaga User is able to:
+* Know how Many Correct Answers they Got
+* Know their Score
+
+### Feature -> Practice Memorizing Cards
+
+Ensure that a Senpaga User is able to:
+* See the Cards Properly
+* Customize their Memorizing Experience
+* Input their Answers at the End
