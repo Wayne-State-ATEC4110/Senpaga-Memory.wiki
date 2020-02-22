@@ -30,3 +30,7 @@
 Senpaga Memory uses a Pipe-And-Filter architecture due to how interwoven many of our classes are with each other.  Data is also sequentially transferred from one class to another seamlessly in our program, which is a hallmark of the Pipe-And-Filter style.  We also personally believe that this type of architecture will be easier for us to debug.  A possible disadvantage to using this style is the fact that we will have to make our data-structures more uniform from class-to-class.
 
 # Section#5 - Alternate architecture style
+
+## Master-Slave
+
+If we decided to base our system more heavily around databases, this architecture would be the best.  Unfortunately, since our program seems to not be using as much database functions as we once thought, this architecture would hinder us more than help us.  Also, our project is a bit hard to decompose, which makes using this architectural pattern not a good choice.
