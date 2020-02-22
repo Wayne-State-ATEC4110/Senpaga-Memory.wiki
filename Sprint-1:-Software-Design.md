@@ -34,3 +34,15 @@ Stopwatch |
 -seconds : double
 The rest of the methods are get/set methods
 
+Scorekeeping |
+--------- |
+-score : int
+The rest of the methods are get/set methods
+
+UI |
+--------- |
+-uiUser : Cards
+-collect : Correct
++cardView(column : int) : void
+
+
