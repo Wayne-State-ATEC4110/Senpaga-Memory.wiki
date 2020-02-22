@@ -38,3 +38,16 @@
 
 ## User Story 17
 * Same as User Story 14 but looping through two files.
+
+# Calvin Brooks
+
+## User Story 19
+
+* Prompt user for number type (Decimal, Binary, Hexadecimal)
+* Validate number type. Ask user to renter number type if wrong
+* Save number type for later use
+
+## User Story 20
+* Prompt user for amount of numbers to memorize
+* Validate that amount is greater than 5. Ask user to amount if wrong
+* Save number amount for later use
