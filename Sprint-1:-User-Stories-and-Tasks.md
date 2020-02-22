@@ -25,6 +25,7 @@
 * Create a reader to scan in user input from console.
 * Create a writer that creates a file if it does not already exists.
 * Read user input and write to file.
+* When user enters quit keyword hand control to option menu.
 
 ## User Story 14
 * Create method containing a switch statement to display file options, user file only being one of them.
