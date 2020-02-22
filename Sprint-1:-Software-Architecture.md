@@ -19,3 +19,7 @@
 # Section#3 - Use case diagram
 
 ![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/Sprint%201%20Use%20Case%20Diagram.png)
+
+# Section#4 - Architecture style
+
+# Section#5 - Alternate architecture style
