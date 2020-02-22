@@ -12,3 +12,6 @@ A common design pattern used throughout this assignment is the observer pattern.
 
 ![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/RandomWordMemoryGame.png)
 
+## Logan Jackson
+
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/ClassDiagrams.png)
