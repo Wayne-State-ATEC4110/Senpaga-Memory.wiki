@@ -18,3 +18,22 @@
 * Calculate how many answers are correct
 * Create a method to display how many were correct
 * Score the user
+
+#Christine Thomas
+
+## User Story 13
+* Create a reader to scan in user input from console.
+* Create a writer that creates a file if it does not already exists.
+* Read user input and write to file.
+
+## User Story 14
+* Create method containing a switch statement to display file options, user file only being one of them.
+* Pass switch statement choice contents to superclass method that populates the array.
+* Create string buffer to hold files in said method.
+* Loop through string buffer as instructed by user selection in subclass switch statement.
+* Read file line by line until end of file.
+* Write file contents to ArrayList.
+
+
+## User Story 17
+* Same as User Story 14 but looping through two files.
