@@ -28,7 +28,7 @@
 * When user enters quit keyword hand control to option menu.
 
 ## User Story 14
-* Create method containing a switch statement to display file options, user file only being one of them.
+* Create method containing a switch statement to display file options, user file being one of them.
 * Pass switch statement choice contents to superclass method that populates the array.
 * Create string buffer to hold files in said method.
 * Loop through string buffer as instructed by user selection in subclass switch statement.
