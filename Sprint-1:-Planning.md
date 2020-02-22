@@ -50,7 +50,6 @@ Ensure that a Senpaga User is able to:
 
 Ensure that a Senpaga User is able to:
 * Select an option from the menu.
-* Add words to their user file.
 
 ### Feature -> Memorize Names Game.
 
