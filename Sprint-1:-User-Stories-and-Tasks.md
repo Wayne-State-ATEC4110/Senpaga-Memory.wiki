@@ -19,7 +19,7 @@
 * Create a method to display how many were correct
 * Score the user
 
-#Christine Thomas
+# Christine Thomas
 
 ## User Story 13
 * Create a reader to scan in user input from console.
