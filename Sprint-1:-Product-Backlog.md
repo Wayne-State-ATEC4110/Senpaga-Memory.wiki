@@ -17,6 +17,17 @@
 | Score the user as fast as possible | 2 story points |
 
 **Logan Jackson**
+| Backlog Item | Estimated Story Points |
+| ------------ | ---------------------- |
+| As a user, I want an options page which displays the different features of Senpaga Memory, so that I can select an option.
+ | 10 story points |
+| As a user, I want an option to display names, so that I can practice memorizing names. | 10 story points |
+| The system shall load names from a file into an array. | 6 story points |
+| The system shall prompt the user for an option on how to display the random names. | 6 story points |
+| The system shall display random names from the array. | 6 story points |
+| The systems shall prompt the user to select which mode to memorize random names. | 5 story points |
+| The system shall prompt the user to enter the names previously printed. | 7 story points |
+| The system shall calculate the percentage of names correct.| 7 story points |
 
 **Christine Thomas**
 
