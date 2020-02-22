@@ -1,6 +1,6 @@
 # Section#1 - Software architecture diagram
 
-
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/Sprint%201%20Sequence%20Diagram.png)
 
 # Section#2 - Components
 
