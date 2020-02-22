@@ -13,7 +13,6 @@
 | Provide a UI that will appear when the user is done memorizing | 7 story points |
 | Provide a timer for cards memorization | 6 story points |
 | Create a correctness checker to assist in scorekeeping | 8 story points |
-| Wait 1 second between user inputs during correctness checking | 3 story points |
 | Score the user as fast as possible | 2 story points |
 
 **Logan Jackson**
