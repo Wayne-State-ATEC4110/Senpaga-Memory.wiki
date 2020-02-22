@@ -34,3 +34,7 @@ Senpaga Memory uses a Pipe-And-Filter architecture due to how interwoven many of
 ## Master-Slave
 
 If we decided to base our system more heavily around databases, this architecture would be the best.  Unfortunately, since our program seems to not be using as much database functions as we once thought, this architecture would hinder us more than help us.  Also, our project is a bit hard to decompose, which makes using this architectural pattern not a good choice.
+
+## Model-View-Controller
+
+Since our system is largely driven through the use of user interfaces, the Model-View-Controller architecture would have been another great style for us to emulate.  Another reason why this architecture style would have been great for us is because our system can communicate with the data in a multitude of ways.  Despite these advantages, a downside of using this architecture style is the complex code that often follows it.
