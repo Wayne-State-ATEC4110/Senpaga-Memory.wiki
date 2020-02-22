@@ -11,7 +11,7 @@ The goal of this Sprint is to establish a firm base for our project.  From this 
 | Add Words | Christine | 2 | | | | 2 |  | |
 | Choose File(s) | Christine | 1 | | | 2 | 1 |  | |
 | Options Menu | Logan | 1 | 1 | | | | | |
-| Implement Name Mode | Logan | | 1 | 2 | 2 | | | |
+| Implement Name Mode | Logan | | 2 | 2 | 2 | | | |
 
 # **Acceptance Criteria**
 
