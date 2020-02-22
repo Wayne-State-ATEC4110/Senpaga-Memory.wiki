@@ -12,7 +12,6 @@ The goal of this Sprint is to establish a firm base for our project.  From this 
 | Choose File(s) | Christine | 1 | | | 2 | 1 |  | |
 
 # **Acceptance Criteria**
-
 ## **Ervin Colston**
 
 ### Feature -> Correctness Checker and Scorer
