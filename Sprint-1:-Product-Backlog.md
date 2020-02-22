@@ -1,12 +1,21 @@
 **Calvin Brooks**
 
+| Backlog Item | Estimated Story Points |
+| ------------ | ---------------------- |
+| As a user, I want to be able to choose number type (decimal, binary, hexadecimal) | 10 story points |
+| As a user, I want to choose how many numbers I remember | 10 story points |
+| As a user, I want to be able to edit my profile, so that I may modify my information if needed | 6 story points |
+| As a user, I want to see my own training sessions, so that I may monitor my progress | 6 story points |
+| As a user, I want to see the training sessions of other users, so that I may compare my progress to theirs | 3 story points |
+| As a user, I want to clear the screen if it gets too full | 2 story points |
+
 **Ervin Colston**
 
 | Backlog Item | Estimated Story Points |
 | ------------ | ---------------------- |
 | As a user, I want a mode that displays playing cards so that I can memorize them | 10 story points |
 | As a user, I want to randomize packs of cards so that the order isn't the same | 7 story points |
-| As a user, I want a scorekeeper to know how well I've practiced | 9 story points |
+| As a user, I want to choose which layout I view the numbers in | 1 story points |
 | Allow a user to customize their card memorization experience | 6 story points |
 | Display each pack of cards in a user-defined matrix | 5 story points |
 | Initialize each pack of cards | 5 story points |
