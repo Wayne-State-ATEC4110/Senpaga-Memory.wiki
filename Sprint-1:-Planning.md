@@ -60,4 +60,19 @@ Ensure that a Senpaga User is able to:
 * Choose how long allowed to view names.
 * Choose which type of names to use.
 
+## **Calvin Brooks**
+
+### Feature -> Correct Number Scorer
+
+Ensure that a Senpaga User is able to:
+* Receive proper score
+* Display Score
+
+### Feature -> Practice Memorizing Numbers
+
+Ensure that a Senpaga User is able to:
+* Select number type
+* Select amount of numbers to remember
+* Display numbers properly
+* Input their Answers 
 
