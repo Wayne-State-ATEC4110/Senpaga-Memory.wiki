@@ -44,4 +44,19 @@ Ensure that a Senpaga User is able to:
 * View their options via a menu.
 * Choose up to three text files to play with.
 
+## **Logan Jackson**
+
+### Feature -> Options Menu
+
+Ensure that a Senpaga User is able to:
+* Select an option from the menu.
+* Add words to their user file.
+
+### Feature -> Memorize Names Game.
+
+Ensure that a Senpaga User is able to:
+* Choose how many names to memorize.
+* Choose how long allowed to view names.
+* Choose which type of names to use.
+
 
