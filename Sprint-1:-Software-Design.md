@@ -49,4 +49,7 @@ UI |
 -collect : Correct
 +cardView(column : int) : void
 
+## Christine Thomas
+
+
 
