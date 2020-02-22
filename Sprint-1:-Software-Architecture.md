@@ -19,6 +19,10 @@
 
 **Class MemorizeNames**-> Another one of the complex classes in this sprint. This class controls mostly everything for the name memorization mode. Names are stored in an array from a file and random names are picked from the created array.
 
+**Class WordMemorization**-> This class deals with files. There is a method that allows the user to add words to their user word text file and there is a function that reads the three Senpaga word files in any combination into an ArrayList and prints it out. 
+
+**Class UserInterface**-> This class displays a menu of file choice options to the user that will be used in their current game. They can also choose to add words or quit from here.
+
 # Section#3 - Use case diagram
 
 ![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/Sprint%201%20Use%20Case%20Diagram.png)
