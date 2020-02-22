@@ -27,3 +27,10 @@ Cards |
 +randomize() : void
 +customization() : void
 +end() : void
+
+Stopwatch |
+--------- |
+-begin : long
+-seconds : double
+The rest of the methods are get/set methods
+
