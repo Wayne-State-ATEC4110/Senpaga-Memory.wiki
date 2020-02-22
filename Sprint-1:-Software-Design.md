@@ -1,5 +1,9 @@
 # Class Diagram
 
+# Desgin Patterns
+
+A common design pattern used throughout this assignment is the observer pattern.  The reason being is because many of our components are very interconnected, so it made sense to us to use the factory pattern.
+
 ## Ervin Colston
 
 Correct |
