@@ -36,7 +36,7 @@ Ensure that a Senpaga User is able to:
 * Create their own private user file to store words in.
 * Add words to their user file.
 
-### Feature -> Choose Senpaga Text Files to use in-game.
+### Feature -> Choose Senpaga Text Files to use in game.
 
 Ensure that a Senpaga User is able to:
 * View their options via a menu.
