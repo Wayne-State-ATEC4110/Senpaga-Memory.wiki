@@ -8,6 +8,8 @@ The goal of this Sprint is to establish a firm base for our project.  From this 
 | ---- | ----- | --- | ---- | ---- | ----- | --- | --- | --- |
 | Code the Scorekeeper | Ervin | 2 | | 2 | | | | |
 | Implement the Cards Mode | Ervin | | | | | 2 | 2 | |
+| Add Words | Christine | 2 | | | | 2 |  | |
+| Choose File(s) | Christine | 1 | | | 2 | 1 |  | |
 
 # **Acceptance Criteria**
 
@@ -25,3 +27,19 @@ Ensure that a Senpaga User is able to:
 * See the Cards Properly
 * Customize their Memorizing Experience
 * Input their Answers at the End
+
+## **Christine Thomas**
+
+### Feature -> Add Words
+
+Ensure that a Senpaga User is able to:
+* Create their own private user file to store words in.
+* Add words to their user file.
+
+### Feature -> Choose Senpaga Text Files to use in-game.
+
+Ensure that a Senpaga User is able to:
+* View their options via a menu.
+* Choose up to three text files to play with.
+
+
