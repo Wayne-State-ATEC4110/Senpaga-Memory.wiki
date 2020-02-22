@@ -51,5 +51,5 @@ UI |
 
 ## Christine Thomas
 
-
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/RandomWordMemoryGame.png)
 
