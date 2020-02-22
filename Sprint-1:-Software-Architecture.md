@@ -4,7 +4,6 @@
 
 # Section#2 - Components
 
-**Class Main**-> Functions like the Main in any program.  From this file, all of the other classes are accessed.
 
 **Class Cards**-> Holds the main meat of the Cards Mode functionality.  Functionality includes: a card randomizer, customization code, and a code that ends the memorization mode. Has an array that stores all of the cards.  
 
