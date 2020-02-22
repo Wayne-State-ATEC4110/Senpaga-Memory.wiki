@@ -16,6 +16,10 @@
 
 **Class UI**->Responsible for the UI of the cards.  Uses a card object to randomize the packs and a file writer to record the true order of each of the card packs.
 
+**Class Options**-> Functions as a menu system for the program. This class links all of the program together with all the options available for the user to access.
+
+**Class MemorizeNames**-> Another one of the complex classes in this sprint. This class controls mostly everything for the name memorization mode. Names are stored in an array from a file and random names are picked from the created array.
+
 # Section#3 - Use case diagram
 
 ![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/Sprint%201%20Use%20Case%20Diagram.png)
