@@ -12,6 +12,8 @@ The goal of this Sprint is to establish a firm base for our project.  From this 
 | Choose File(s) | Christine | 1 | | | 2 | 1 |  | |
 | Options Menu | Logan | 1 | 1 | | | | | |
 | Implement Name Mode | Logan | | 2 | 2 | 2 | | | |
+| Implement the Numbers Mode | Calvin | 1 | 2 | 2 | | 2 | 1 | |
+| Score the Numbers Mode | Calvin | 1 | 1 | 2 | | 1 | | |
 
 # **Acceptance Criteria**
 
