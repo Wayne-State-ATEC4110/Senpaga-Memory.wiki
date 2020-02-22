@@ -10,7 +10,8 @@ The goal of this Sprint is to establish a firm base for our project.  From this 
 | Implement the Cards Mode | Ervin | | | | | 2 | 2 | |
 | Add Words | Christine | 2 | | | | 2 |  | |
 | Choose File(s) | Christine | 1 | | | 2 | 1 |  | |
-| Options Menu | Logan | 1 | |1 |  |  |  | |
+| Options Menu | Logan | 1 | 1 | | | | | |
+| Implement Name Mode | Logan | | 1 | 2 | 2 | | | |
 
 # **Acceptance Criteria**
 
