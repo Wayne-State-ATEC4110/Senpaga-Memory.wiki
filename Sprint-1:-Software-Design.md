@@ -2,9 +2,8 @@
 
 ## Ervin Colston
 
-Cards |
+Correct |
 --------- |
-**Correct**
 -userAttempt : File
 -systemAttempt : File
 -correctNumber : int
@@ -14,3 +13,17 @@ Cards |
 +readFromFile() : void
 +compare() : void
 +clear() : void
+
+Cards |
+--------- |
+-cards : String[]
+-packNumber : int
+-jokerBool : boolean
+-row : int
+-column : int
+-satisfaction : boolean
+-cardNumber : int
+-sc : Scanner
++randomize() : void
++customization() : void
++end() : void
