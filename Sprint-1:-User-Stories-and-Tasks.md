@@ -51,3 +51,18 @@
 * Prompt user for amount of numbers to memorize
 * Validate that amount is greater than 5. Ask user to amount if wrong
 * Save number amount for later use
+
+# Logan Jackson
+
+## User Story 7
+* Creates a menu object
+* Read user input and run option tasks.
+* When the user quits in the menu, the program ends.
+
+## User Story 8
+* Allows user to select type of names to memorize
+* Creates an array of names based on how many names the user wants to memorize
+* Reads names from a file until array is filled.
+* Displays names for user specified time.
+* Takes input from user for names memorized
+* Gives user score based on names correct.
