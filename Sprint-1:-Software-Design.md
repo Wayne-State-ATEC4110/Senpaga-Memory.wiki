@@ -6,7 +6,7 @@ A common design pattern used throughout this assignment is the observer pattern.
 
 ## Ervin Colston
 
-
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory)
 
 ## Christine Thomas
 
