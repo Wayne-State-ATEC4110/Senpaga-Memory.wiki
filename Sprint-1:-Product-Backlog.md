@@ -20,8 +20,8 @@
 
 **Christine Thomas**
 
-| Backlog Item | Estimated Story Points   |
-| ------------ | ------------------------ |
+| Backlog Item | Estimated Story Points |
+| ------------ | ---------------------- |
 | Display words in columns to the user. | 10 Story Points |
 | Randomize words before game begins. | 10 Story Points |
 |As a user, I want to choose how many words to memorize, to make the game more challenging. | 9 Story Points |
