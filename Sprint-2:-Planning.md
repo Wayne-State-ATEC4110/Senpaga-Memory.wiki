@@ -20,7 +20,7 @@ Ensure that a Senpaga User is able to:
 * Delete words from their Senpaga User File.
 * Have the file update to reflect any deletions.
 
-### Feature -> Choose Difficulty Setting.
+### Feature -> Select Difficulty.
 
 Ensure that a Senpaga User is able to:
 * Choose their preferred word count via difficulty selection.
