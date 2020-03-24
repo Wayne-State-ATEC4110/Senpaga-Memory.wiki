@@ -8,3 +8,20 @@ The goal of this Sprint is to extend our program's functionality, and make it mo
 | ---- | ----- | --- | ---- | ---- | ----- | --- | --- | --- |
 | Delete Words | Christine | 2 | 1 | 1 | |  |  | |
 | Choose Difficulty Setting | Christine | 2 | 2 | |  |  |  | |
+
+# Acceptance Criteria
+
+
+## **Christine Thomas**
+
+### Feature -> Delete Words.
+
+Ensure that a Senpaga User is able to:
+* Delete words from their Senpaga User File.
+* Have the file update to reflect any deletions.
+
+### Feature -> Choose Difficulty Setting.
+
+Ensure that a Senpaga User is able to:
+* Choose their preferred word count via difficulty selection.
+* Select from one of three difficulty settings: Easy, Medium, and Hard.
