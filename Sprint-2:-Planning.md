@@ -10,6 +10,7 @@ The goal of this Sprint is to extend our program's functionality, and make it mo
 | Choose Difficulty Setting | Christine | 2 | 2 | |  |  |  | |
 | Joker Cards Setting | Ervin | 1 | | 1 | 2 | | | |
 | Managing Multiple User | Ervin | 2 | 2 | 2 |  | | | |
+| Adding Rainy Day Features to Sprint 1 Features | Ervin | | | | | 1 | 1 | |
 
 # Acceptance Criteria
 
