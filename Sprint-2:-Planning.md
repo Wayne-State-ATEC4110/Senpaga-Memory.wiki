@@ -8,6 +8,8 @@ The goal of this Sprint is to extend our program's functionality, and make it mo
 | ---- | ----- | --- | ---- | ---- | ----- | --- | --- | --- |
 | Delete Words | Christine | 2 | 1 | 1 | |  |  | |
 | Choose Difficulty Setting | Christine | 2 | 2 | |  |  |  | |
+| Joker Cards Setting | Ervin | 1 | | 1 | 2 | | | |
+| Managing Multiple User | Ervin | 2 | 2 | 2 |  | | | |
 
 # Acceptance Criteria
 
