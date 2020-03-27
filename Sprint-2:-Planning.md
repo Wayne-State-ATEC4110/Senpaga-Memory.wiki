@@ -28,3 +28,17 @@ Ensure that a Senpaga User is able to:
 Ensure that a Senpaga User is able to:
 * Choose their preferred word count via difficulty selection.
 * Select from one of three difficulty settings: Easy, Medium, and Hard.
+
+## **Ervin Colston**
+
+### Feature -> Add Joker Mode.
+
+Ensure that a Senpaga User is able to:
+* Choose whether or not they want to add Joker cards to their memorization session.
+
+### Feature -> Managing Multiple Users.
+
+Ensure that a Senpaga User is able to:
+* Easily navigate through the data stored in the database.
+* Have the option to switch to different users stored in the program.
+* Updates the user that a user switch has been made.
