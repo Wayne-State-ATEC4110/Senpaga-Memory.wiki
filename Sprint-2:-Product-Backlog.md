@@ -18,5 +18,15 @@
 | The user shall have the ability to play on one of 3 difficulty settings. | 8 Story Points |
 | The user shall have the ability to delete words they added. | 7 Story Points |
 
+# Logan Jackson
+
+| Backlog Item | Estimated Story Points |
+| ------------ | ---------------------- |
+| Loads names in a random order so each game is different. | 10 Story Points |
+| As a user, I want to choose how many names to memorize. | 9 Story Points |
+| The user shall have the option to use user defined names. | 9 Story Points |
+| As a user, I want to choose how long I have to view the names before the screen clears. | 8 Story Points |
+| As a user, I want to choose how many names will print per row. | 6 Story Points |
+
 
 
