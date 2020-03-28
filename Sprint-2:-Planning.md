@@ -44,3 +44,18 @@ Ensure that a Senpaga User is able to:
 * Easily navigate through the data stored in the database.
 * Have the option to switch to different users stored in the program.
 * Updates the user that a user switch has been made.
+
+## **Logan Jackson**
+
+### Feature -> Add User Defined Names.
+
+Ensure that a Senpaga User is able to:
+* Type names to use in the name memorization game.
+* Have these names written to a file for continued use.
+
+### Feature -> Choose Layout For Viewing Names.
+
+Ensure that a Senpaga User is able to:
+* Select how many names the system shall display per row.
+* View names in an easy to read fashion.
+
