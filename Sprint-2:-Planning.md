@@ -12,8 +12,8 @@ The goal of this Sprint is to extend our program's functionality, and make it mo
 | Managing Multiple User | Ervin | 2 | 2 | 2 |  | | | |
 | Adding Rainy Day Features to Sprint 1 Features | Ervin | | | | | 1 | 1 | |
 | User Defined Names | Logan | 2 | | 2 | | | | |
-| Choose Name Layout | Logan | | | | | 1| | |
-| User Validation For Sprint 1 Features | Logan | | | | | 1| | |
+| Choose Name Layout | Logan | | 1| 1| | 1| | |
+| User Validation For Sprint 1 Features | Logan |1 | | | | 1| | |
 # Acceptance Criteria
 
 
