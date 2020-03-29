@@ -18,6 +18,7 @@ O -> The two classes were designed in such a way as to encourage further extensi
 
 # Christine Thomas
 
+## All Use Cases
 Pattern Used: Singleton.
 
 My entire game is accessed through a single instance of the MenuSystem class.
