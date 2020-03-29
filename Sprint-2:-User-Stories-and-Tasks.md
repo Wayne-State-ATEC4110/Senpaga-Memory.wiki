@@ -10,8 +10,7 @@
 ## User Story 18
 * Create menu for game modes
 * Take in user input and validate it
-* Create a practice mode with no timer
-* Create a competitive mode with a timer
+
 
 # Logan Jackson
 
