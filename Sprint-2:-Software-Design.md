@@ -1,1 +1,17 @@
-Under Construction
+A common design pattern used throughout this assignment is the observer pattern. The reason being is because many of our components are very interconnected, so it made sense to us to use the factory pattern.
+
+Out of the SOLID principles, the two we used the most were the SRP and ISP principle.
+
+# Ervin Colston
+
+## US3
+
+Pattern used: Observer
+S -> The class that contains the Joker functionality only deals with operations on cards and nothing else.
+O -> To add the Joker class to the program, the original card class was not modified in any way, instead it was extended.
+
+## US6
+
+Pattern Used: Observer
+S -> The two database classes are completely separate.  One class deals with the basic database operations, while another class deals with a specific operation concerning databases.
+O -> The two classes were designed in such a way as to encourage further extension if needed.
