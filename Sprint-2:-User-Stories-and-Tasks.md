@@ -1,15 +1,15 @@
 # Christine Thomas
 
 ## User Story 16
-* [Get user's file selection] (https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/116)
-* [Create menu for difficulty settings] (https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/114)
-* [Take in user input and validate it] (https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/115)
-* [Create different word count for each difficulty setting as a sublist of file selection] (https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/117)
+* [Get user's file selection](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/116)
+* [Create menu for difficulty settings](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/114)
+* [Take in user input and validate it](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/115)
+* [Create different word count for each difficulty setting as a sublist of file selection](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/117)
 
 
 ## User Story 18
-* [Create menu for game modes] (https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/114)
-* [Take in user input and validate it] (https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/115)
+* [Create menu for game modes](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/114)
+* [Take in user input and validate it](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/115)
 
 
 # Logan Jackson
