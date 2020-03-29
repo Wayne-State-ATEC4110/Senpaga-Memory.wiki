@@ -30,6 +30,9 @@ These physical systems store data the user enters.
 
 * User Defined Names Text File
 * Default Names Text File
+* User Defined Words Text File
+* Default Words Text File
+* Foreign Words Text File
 
 # Section#3 - Use case diagram
 
