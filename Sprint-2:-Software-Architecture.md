@@ -1,5 +1,7 @@
 # Section#1 - Software architecture diagram
 
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/pipe.jpg)
+
 # Section#2 - Components
 
 # Section#3 - Use case diagram
