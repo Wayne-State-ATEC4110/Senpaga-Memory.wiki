@@ -4,6 +4,8 @@
 
 ![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/RandomWordMemoryGame.png)
 
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/RandomNameMemoryGame.png)
+
 ![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/Sprint%202%20Sequence%20Diagram.jpg)
 
 # Section#2 - Components
