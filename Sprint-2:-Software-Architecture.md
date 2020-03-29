@@ -2,6 +2,8 @@
 
 ![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/pipe.jpg)
 
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/RandomWordMemoryGame.png)
+
 # Section#2 - Components
 
 ## Databases
