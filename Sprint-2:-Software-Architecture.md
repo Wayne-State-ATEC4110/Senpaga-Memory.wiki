@@ -4,6 +4,26 @@
 
 # Section#2 - Components
 
+## Databases
+
+These physical systems store all of the data that the system uses.  Sqlite databases and text files are used to store data in Senpaga Memory.
+
+## Data Drivers
+
+These include all of the other files that interface with the data in order to read and write to the different databases contained in the system.
+
+* Cards Class
+* Database Connection Class
+* Managing User Class
+
+## Data Providers
+
+These include functionalities that display data that is pertinent to the user.
+
+* Stopwatch
+* Correctness Checker
+* Scorekeeper
+
 # Section#3 - Use case diagram
 
 # Section#4 - Architecture style
