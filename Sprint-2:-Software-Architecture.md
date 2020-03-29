@@ -24,6 +24,13 @@ These include functionalities that display data that is pertinent to the user.
 * Correctness Checker
 * Scorekeeper
 
+## Text Files
+
+These physical systems store data the user enters. 
+
+* User Defined Names Text File
+* Default Names Text File
+
 # Section#3 - Use case diagram
 
 # Section#4 - Architecture style
