@@ -4,6 +4,8 @@
 
 ![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/RandomWordMemoryGame.png)
 
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/Sprint%202%20Sequence%20Diagram.jpg)
+
 # Section#2 - Components
 
 ## Databases
@@ -46,6 +48,8 @@ These systems allow the user to navigate the games.
 * Difficulty Menu
 
 # Section#3 - Use case diagram
+
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/Sprint%202%20Use%20Case%20Diagram.jpg)
 
 # Section#4 - Architecture style
 
