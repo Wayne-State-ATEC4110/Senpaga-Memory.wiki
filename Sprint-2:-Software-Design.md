@@ -19,8 +19,8 @@ O -> The two classes were designed in such a way as to encourage further extensi
 # Christine Thomas
 
 ## All Use Cases
-Pattern Used: Singleton.
 
+Pattern Used: Singleton.
 My entire game is accessed through a single instance of the MenuSystem class.
 S -> MenuSystem, SenpagaFileOps, ArrayListOps, and MemorizeWordsGame are all separate classes that do one thing.
 O -> ArrayListOps extends SenpagaFileOps. Instead of adding my functions that handle ArrayList manipulation to the SenpagaFileOps class, I extended it.
