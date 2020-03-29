@@ -26,3 +26,16 @@
 * Ask user for amount of names to display per row
 * Take in user input and validate it
 * Print up to the user specified amount of names per row.
+
+# Ervin Colston
+
+## User Story 3
+* [Implement Joker Mode in the Cards Session](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/101)
+* [Add a Rainy Day Solution to the Joker Mode](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/102)
+
+## User Story 6
+* [Connect to a Sqlite Database ](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/103)
+* [Add Exception Handling to Database Connection](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/104)
+* [Print the users stored in the database](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/105)
+* [Choose User Whom You Want to Be](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/106)
+* [Rainyday Solution for Choosing a User](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/107)
