@@ -15,16 +15,16 @@
 # Logan Jackson
 
 ## User Story 8
-* Ask user to select name type.
-* Take in user input and store it in file
-* Print names from file.
-* Prompt user to guess names
-* Give user a score based on names guessed correct.
+* [Ask user to select name type.](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/119)
+* [Take in user input and store it in file](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/119)
+* [Print names from file.](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/119)
+* [Prompt user to guess names](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/119)
+* [Give user a score based on names guessed correct.](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/119)
 
 ## User Story 9
-* Ask user for amount of names to display per row
-* Take in user input and validate it
-* Print up to the user specified amount of names per row.
+* [Ask user for amount of names to display per row](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/120)
+* [Take in user input and validate it](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/118)
+* [Print up to the user specified amount of names per row.](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/120)
 
 # Ervin Colston
 
