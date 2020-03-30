@@ -21,6 +21,7 @@ These include all of the other files that interface with the data in order to re
 * Cards Class
 * Database Connection Class
 * Managing User Class
+* User Master DAO Class
 
 ## Data Providers
 
