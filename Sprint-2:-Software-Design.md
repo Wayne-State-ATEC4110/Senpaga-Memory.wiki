@@ -43,5 +43,5 @@ S -> The class that only the functionality to clear the screen and nothing else.
 ## US21
 
 Pattern Used: DAO
-S -> One class is used only for creating object to store data retrieved from the DAO layed. The other is used to communicate with the database. The DAO class implements an interface which define the standard operations
+S -> One class is used only for creating object to store data retrieved from the DAO layed. The other is used to communicate with the database. The DAO class implements an interface which define the standard operations.
 O -> The two classes were designed in such a way as to encourage further extension if needed.
