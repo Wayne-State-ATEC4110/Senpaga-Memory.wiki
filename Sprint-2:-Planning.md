@@ -14,6 +14,9 @@ The goal of this Sprint is to extend our program's functionality, and make it mo
 | User Defined Names | Logan | 2 | | 2 | | | | |
 | Choose Name Layout | Logan | | 1| 1| | 1| | |
 | User Validation For Sprint 1 Features | Logan |1 | | | | 1| | |
+| Implement Clear Screen Functionality | Calvin |1 | | | | | | |
+| Implement Add User Functionality | Calvin |1 |1 |1 | | |1 | |
+Implement Delete User Functionality | Calvin |1 |1 |1 | | |1 | |
 # Acceptance Criteria
 
 
@@ -58,4 +61,22 @@ Ensure that a Senpaga User is able to:
 Ensure that a Senpaga User is able to:
 * Select how many names the system shall display per row.
 * View names in an easy to read fashion.
+
+## **Calvin Brooks**
+
+### Feature -> Clear Screen.
+
+Ensure that a Senpaga User is able to:
+* Clear screen if it gets too full
+* Clear screen before inputting what was memorized .
+
+### Feature -> Add User.
+
+Ensure that a Senpaga User is able to:
+* Add username to database
+
+### Feature -> Delete User.
+
+Ensure that a Senpaga User is able to:
+* Delete username from database
 
