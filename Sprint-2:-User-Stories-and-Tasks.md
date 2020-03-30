@@ -38,3 +38,12 @@
 * [Print the users stored in the database](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/105)
 * [Choose User Whom You Want to Be](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/106)
 * [Rainyday Solution for Choosing a User](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/107)
+
+# Calvin Brooks
+
+## [User Story 24](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/57)
+* [Implement Clear Screen Functionality](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/123)
+
+## [User Story 21](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/51)
+* [Implement Add User Functionality](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/124)
+* [Implement Delete User Functionality](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/125)
