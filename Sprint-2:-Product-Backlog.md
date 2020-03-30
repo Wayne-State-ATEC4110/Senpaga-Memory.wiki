@@ -28,5 +28,10 @@
 | As a user, I want to choose how long I have to view the names before the screen clears. | 8 Story Points |
 | As a user, I want to choose how many names will print per row. | 6 Story Points |
 
+# Calvin Brooks
 
-
+| Backlog Item | Estimated Story Points |
+|-|-|
+| As a user, I want to clear the screen if it gets too full. | 10 Story Points |
+| Implement Add User Functionality | 6 Story Points |
+| Implement Delete User Functionality | 6 Story Points |
