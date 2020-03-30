@@ -32,3 +32,16 @@ O -> ArrayListOps extends SenpagaFileOps. Instead of adding my functions that ha
 Pattern Used: Observer.
 S -> Options, MemorizeNames, and UserValidation are classes which each do their own thing.
 O -> UserValidation is open for extension, but closed for modification. The file is open to add new features if needed in the future.
+
+# Ervin Colston
+
+## US24
+
+Pattern used: Observer
+S -> The class that only the functionality to clear the screen and nothing else.
+
+## US21
+
+Pattern Used: DAO
+S -> One class is used only for creating object to store data retrieved from the DAO layed. The other is used to communicate with the database. The DAO class implements an interface which define the standard operations
+O -> The two classes were designed in such a way as to encourage further extension if needed.
