@@ -33,7 +33,7 @@ Pattern Used: Observer.
 S -> Options, MemorizeNames, and UserValidation are classes which each do their own thing.
 O -> UserValidation is open for extension, but closed for modification. The file is open to add new features if needed in the future.
 
-# Ervin Colston
+# Calvin Brooks
 
 ## US24
 
