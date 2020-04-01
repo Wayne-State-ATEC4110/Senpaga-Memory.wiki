@@ -3,3 +3,4 @@
 | --- | --- | --- | --- |
 | **Christine**: Did research for the next part of the assignment | Continue to research more for Sprint 3 | Unit testing properly. | 12 |
 | **Ervin**: Started to decide how I want to accomplish Sprint 3 | Start doing Sprint 3 ASAP | There are no obstacles currently in my way | 12 |
+| **Calvin**: Added a Sprint 3 folder to Github containing all of our most up to date files | Make sure that there are absolutely no errors in the jar file | No obstacles so far | 12 |
