@@ -14,8 +14,8 @@
 # Christine Thomas
 
 ## [User Story 16](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/31)
-* [Ask user for custom word count]
-* [Validate user input]
+* [Ask user for custom word count](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/131)
+* [Validate user input](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/132)
 
 ## [User Story 15](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/30)
-* [Ask user for file type]
+* [Ask user for file type](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/133)
