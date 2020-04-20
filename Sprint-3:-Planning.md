@@ -13,6 +13,11 @@ The goal of this Sprint is to extend our program's functionality, while also fin
 | Leaderboards | Logan | | 1 | 1 | | | | |
 | Leaderboards for specific games | Logan | | | 2 | | | | |
 | Print Leaderboards | Logan | | | | | 1 | | |
+| Update Leaderboards | Ervin | | 3 | | | 1 | | |
+| Choose Packs of Cards | Ervin | |  | 1 | |  | 1 | |
+| Randomize Card Packs | Ervin | |  | 1 | |  | 1 | |
+| Notify User to add Username to Leaderboard files | Ervin | 3 | 2 |  | |  |  | |
+| Add Scoring to Words Memorization section | Ervin |  |  |  | |  |  | 1 |
 
 # Acceptance Criteria
 
