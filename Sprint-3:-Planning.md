@@ -18,6 +18,8 @@ The goal of this Sprint is to extend our program's functionality, while also fin
 | Randomize Card Packs | Ervin | |  | 1 | |  | 1 | |
 | Notify User to add Username to Leaderboard files | Ervin | 3 | 2 |  | |  |  | |
 | Add Scoring to Words Memorization section | Ervin |  |  |  | |  |  | 1 |
+| View Your Training Session | Calvin |  |  |  | |  | 2 | 1 |
+| View Other Users' Training Session | Calvin |  |  |  | |  |  | 1 |
 
 # Acceptance Criteria
 
@@ -88,6 +90,18 @@ Ensure that a Senpaga User is able to:
 
 Ensure that a Senpaga User is able to:
 * See their score after they finish memorizing words
+
+## **Calvin Brooks**
+
+### Feature -> View Your Training Session.
+
+Ensure that a Senpaga User is able to:
+*  See their own training sessions, so that they may monitor their progress
+
+### Feature -> View Other Users' Training Sessions.
+
+Ensure that a Senpaga User is able to:
+*  See the training sessions of other users, so that they may compare progress
 
 
 
