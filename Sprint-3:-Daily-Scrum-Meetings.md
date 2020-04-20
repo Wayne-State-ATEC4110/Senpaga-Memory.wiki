@@ -17,12 +17,12 @@
 # 4-10-20
 | What did you do yesterday? | What will you do today? | What obstacles are in your way? | Minutes |
 | --- | --- | --- | --- |
-| **Christine**: Did research for the next part of the assignment | Continue to research more for Sprint 3 | Unit testing properly. | 12 |
-| **Ervin**: Started to decide how I want to accomplish Sprint 3 | Start doing Sprint 3 ASAP | There are no obstacles currently in my way | 12 |
-| **Calvin**: Added a Sprint 3 folder to Github containing all of our most up to date files | Make sure that there are absolutely no errors in the jar file | No obstacles so far | 12 |
-| **Logan**: Did some planning on what features need to be added for Sprint 3 | Today I will start organizing my branch on Github to prepare for Sprint 3 | No obstacles so far | 12 | 
+| **Christine**: Finished the code from Sprint 2 | Start implementing Sprint 3 code | No obstacles | 20 |
+| **Ervin**: Began implementing some of the update Leaderboards function | Add scoring to the Memorize Words section  | There are no obstacles | 20 |
+| **Calvin**: Set up a Mysql database for my final functions | Implement and error test the Mysql database | No obstacles so far | 20 |
+| **Logan**: Finished about 50% of my functions | Error test and implement the rest of the functions | No obstacles so far | 20 | 
 
-# 4-11-20
+# 4-12-20
 | What did you do yesterday? | What will you do today? | What obstacles are in your way? | Minutes |
 | --- | --- | --- | --- |
 | **Christine**: Did research for the next part of the assignment | Continue to research more for Sprint 3 | Unit testing properly. | 12 |
