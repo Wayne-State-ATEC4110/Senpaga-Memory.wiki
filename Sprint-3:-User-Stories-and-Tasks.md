@@ -10,3 +10,12 @@
 * [Ask user to select what type of Leaderboard to view](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/128)
 * [Load Leaderboard for a specific game into a hash map.](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/130)
 * [Iterate through the leaderboard stored in a hash map and print it.](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/130)
+
+# Christine Thomas
+
+## [User Story 16](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/31)
+* [Ask user for custom word count]
+* [Validate user input]
+
+## [User Story 15](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/30)
+* [Ask user for file type]
