@@ -4,8 +4,8 @@
 | ---- | ----- | --- | ---- | ---- | ----- | --- | --- | --- |
 | Custom Word Count | Christine |  |  |  | 1 |  | 2 | |
 | Start Game with Timer | Christine |  |  | |  |  | 1 | |
-| Start Game without Timer | Christine |  | 1 | |  |  |  | |
-| Score the User | Christine | | | | 1 |  |  | |
+| Start Game without Timer | Christine | | 1 | |  |  |  | |
+| Score the User | Christine | | 1 | | | | | |
 | Leaderboards | Logan | | 1 | 1 | | | | |
 | Leaderboards for specific games | Logan | | | 2 | | | | |
 | Print Leaderboards | Logan | | | | | 1 | | |
