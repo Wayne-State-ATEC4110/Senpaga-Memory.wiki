@@ -5,3 +5,26 @@
 | Custom Word Count | Christine |  |  |  | 1 |  | 2 | |
 | Start Game with Timer | Christine |  |  | |  |  | 1 | |
 | Start Game without Timer | Christine |  | 1 | |  |  |  | |
+
+# Acceptance Criteria
+
+
+## **Christine Thomas**
+
+### Feature -> Custom Word Count.
+
+Ensure that a Senpaga User is able to:
+* Use more or less words than allotted by standard the difficulty setting.
+* Ensure that there are enough words for the user to set as the word count.
+
+### Feature -> Start Game with/without Timer.
+
+Ensure that a Senpaga User is able to:
+* Play a game with a timer.
+* Play a game without a timer.
+* See how much time they took to finish the game.
+
+### Feature -> Score the User.
+
+Ensure that a Senpaga User is able to:
+* See their score after completing a game.
