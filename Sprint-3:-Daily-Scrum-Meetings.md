@@ -33,10 +33,10 @@
 # 4-14-20
 | What did you do yesterday? | What will you do today? | What obstacles are in your way? | Minutes |
 | --- | --- | --- | --- |
-| **Christine**: Did research for the next part of the assignment | Continue to research more for Sprint 3 | Unit testing properly. | 12 |
-| **Ervin**: Started to decide how I want to accomplish Sprint 3 | Start doing Sprint 3 ASAP | There are no obstacles currently in my way | 12 |
-| **Calvin**: Added a Sprint 3 folder to Github containing all of our most up to date files | Make sure that there are absolutely no errors in the jar file | No obstacles so far | 12 |
-| **Logan**: Did some planning on what features need to be added for Sprint 3 | Today I will start organizing my branch on Github to prepare for Sprint 3 | No obstacles so far | 12 | 
+| **Christine**: Finished 80% of my functions | Continue to finish my functions | Getting a Stack Overflow error while printing results | 26 |
+| **Ervin**: Finished notify user method | Finish the leaderboards function in full | No obstacles | 26 |
+| **Calvin**: Nearly finished my functions | finish functions | No obstacles to speak of | 26 |
+| **Logan**: Almost finished my functions | Finish the last parts of my function and maybe polish it up | No obstacles so far | 26 | 
 
 # 4-18-20
 | What did you do yesterday? | What will you do today? | What obstacles are in your way? | Minutes |
