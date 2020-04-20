@@ -25,6 +25,6 @@
 | As a user, I want to update a user's leaderboard score if they break their previous record. | 10 Story Points |
 | As a user, I want to choose how many packs of cards I wish to memorize. | 10 Story Points |
 | As a user, I want to randomize my packs of cards. | 10 Story Points |
-| Add new users to the leaderboards storage file. | 8 Story Points |
+| Notify the User to Add current users to the text files. | 8 Story Points |
 | Add scoring to the word memorization section. | 6 Story Points |
 | Make the getCurrentUser() method easier to work with | 3 Story Points |
