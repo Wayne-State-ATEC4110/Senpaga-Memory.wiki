@@ -31,3 +31,22 @@ Ensure that a Senpaga User is able to:
 
 Ensure that a Senpaga User is able to:
 * See their score after completing a game.
+
+## **Logan Jackson**
+
+### Feature -> Leaderboards.
+
+Ensure that a Senpaga User is able to:
+* Play games and have their scores entered into the leaderboard.
+* Navigate through the different types of leaderboards.
+
+### Feature -> Leaderboards for specific games.
+
+Ensure that a Senpaga User is able to:
+* Play games and have their scores entered into the leaderboard for that specific game.
+
+### Feature -> Print Leaderboards.
+
+Ensure that a Senpaga User is able to:
+* Print the different types of leaderboards.
+
