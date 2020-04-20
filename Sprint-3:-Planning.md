@@ -60,3 +60,38 @@ Ensure that a Senpaga User is able to:
 Ensure that a Senpaga User is able to:
 * Print the different types of leaderboards.
 
+## **Ervin Colston**
+
+### Feature -> Update Leaderboards
+
+Ensure that a Senpaga User is able to:
+* Have their user's leaderboard score updated every time they break their record
+* Make sure that the right leaderboard is updated
+
+### Feature -> Choose Number of Packs 
+
+Ensure that a Senpaga User is able to:
+* Choose the number of card packs they want
+* Make sure they can't go over or under the limit
+
+### Feature -> Randomize Card Packs
+
+Ensure that a Senpaga User is able to:
+* See that the order of their card packs is unique
+
+### Feature -> Notify User
+
+Ensure that a Senpaga User is able to:
+* Be notified whenever their current user is not on each text file
+
+### Feature -> Words Scoring
+
+Ensure that a Senpaga User is able to:
+* See their score after they finish memorizing words
+
+
+
+
+
+
+
