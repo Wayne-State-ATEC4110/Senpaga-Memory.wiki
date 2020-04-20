@@ -14,5 +14,5 @@
 | As a user, I want to be able to set a custom word count. | 10 Story Points |
 | As a user, I want to be able to play in a timed setting. | 9 Story Points |
 | As a user, I want to be able to see how much time I took. | 9 Story Points |
-| As a user, I to be able to play in an untimed setting. | 8 Story Points |
-| As a user, I to be able to see my score. | 8 Story Points |
+| As a user, I want to be able to play in an untimed setting. | 8 Story Points |
+| As a user, I want to be able to see my score. | 8 Story Points |
