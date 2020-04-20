@@ -17,3 +17,14 @@
 | As a user, I want to be able to play in an untimed setting. | 8 Story Points |
 | As a user, I want to be able to see my score. | 8 Story Points |
 | As a user, I to be able to play using a broad range of mixed-language words. | 6 Story Points |
+
+# Ervin Colston
+
+| Backlog Item | Estimated Story Points |
+|-|-|
+| As a user, I want to update a user's leaderboard score if they break their previous record. | 10 Story Points |
+| As a user, I want to choose how many packs of cards I wish to memorize. | 10 Story Points |
+| As a user, I want to randomize my packs of cards. | 10 Story Points |
+| Add new users to the leaderboards storage file. | 8 Story Points |
+| Add scoring to the word memorization section. | 6 Story Points |
+| Make the getCurrentUser() method easier to work with | 3 Story Points |
