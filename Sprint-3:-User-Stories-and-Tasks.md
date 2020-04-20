@@ -19,3 +19,4 @@
 
 ## [User Story 15](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/30)
 * [Ask user for file type](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/133)
+* [Load Foreign Language Words into ArrayList](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/134)
