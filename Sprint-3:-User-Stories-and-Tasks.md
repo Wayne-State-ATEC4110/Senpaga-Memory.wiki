@@ -20,3 +20,14 @@
 ## [User Story 15](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/30)
 * [Ask user for file type](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/133)
 * [Load Foreign Language Words into ArrayList](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/134)
+
+# Ervin Colston
+
+## [User Story 2](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/2)
+* [Choose Number of Card Packs](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/137)
+* [Randomize Card Packs](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/138)
+
+## [User Story 4](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/4)
+* [Update Leaderboards](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/136)
+* [Notify User that there name isn't on the leaderboards](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/139)
+* [Make sure Words scoring is integrated properly](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/140)
