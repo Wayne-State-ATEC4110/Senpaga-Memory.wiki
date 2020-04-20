@@ -25,12 +25,12 @@
 # 4-12-20
 | What did you do yesterday? | What will you do today? | What obstacles are in your way? | Minutes |
 | --- | --- | --- | --- |
-| **Christine**: Did research for the next part of the assignment | Continue to research more for Sprint 3 | Unit testing properly. | 12 |
-| **Ervin**: Started to decide how I want to accomplish Sprint 3 | Start doing Sprint 3 ASAP | There are no obstacles currently in my way | 12 |
-| **Calvin**: Added a Sprint 3 folder to Github containing all of our most up to date files | Make sure that there are absolutely no errors in the jar file | No obstacles so far | 12 |
-| **Logan**: Did some planning on what features need to be added for Sprint 3 | Today I will start organizing my branch on Github to prepare for Sprint 3 | No obstacles so far | 12 | 
+| **Christine**: Continued to implement Sprint 3 code | Continue to implement Sprint 3 code | No obstacles or errors | 23 |
+| **Ervin**: Updated the getCurrentUser() code | Test getCurrentUser() code and add some code to notify a user their username is missing from the leaderboards files | There are no obstacles right now | 23 |
+| **Calvin**: Continued to implement Mysql database | finish up functions | No obstacles so far | 23 |
+| **Logan**: Finished about 75% of my functions | Continue to implement functions | Need to learn more about Hash Maps | 23 | 
 
-# 4-13-20
+# 4-14-20
 | What did you do yesterday? | What will you do today? | What obstacles are in your way? | Minutes |
 | --- | --- | --- | --- |
 | **Christine**: Did research for the next part of the assignment | Continue to research more for Sprint 3 | Unit testing properly. | 12 |
