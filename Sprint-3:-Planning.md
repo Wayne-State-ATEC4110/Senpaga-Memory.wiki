@@ -1,3 +1,7 @@
+#Sprint Goal
+
+The goal of this Sprint is to extend our program's functionality, while also finishing the final parts of the program.  We are mainly polishing up on what we built in Sprint 2. To finish up our program, our goal is to integrate our code quickly and correctly with a reasonable timeframe.
+
 # Sprint Backlog
 
 | Task | Owner | Mon | Tues | Weds | Thurs | Fri | Sat | Sun |
