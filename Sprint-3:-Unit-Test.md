@@ -36,11 +36,11 @@
 
 ## Making sure printing the leaderboard works correctly
 
-![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/Logan_unittest/Logan%20Sprint%203/Sprint3UnitTest.png)
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/Logan_unittest/Logan%20Sprint%203/Sprint3Test2.png)
 
 ## Making sure the leaderboard loads the correct leaderboard
 
-![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/Logan_unittest/Logan%20Sprint%203/Sprint3UnitTest.png)
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/Logan_unittest/Logan%20Sprint%203/Sprint3Test3.png)
 
 # Christine Thomas
 
