@@ -64,4 +64,5 @@
 
 ## Testing the Deletion of a Word with Medium Difficulty and No Timer
 
-![](https://github.com/Wayne-State-ATEC4110/SenpagaMemory/blob/Christine_unittest/Sprint3UnitTest/DeletePlusMediumDiff.png)
+![]
+(https://github.com/Wayne-State-ATEC4110/SenpagaMemory/blob/Christine_unittest/Sprint3UnitTest/DeletePlusMediumDiff.png)
