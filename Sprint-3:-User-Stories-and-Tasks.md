@@ -31,3 +31,15 @@
 * [Update Leaderboards](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/136)
 * [Notify User that there name isn't on the leaderboards](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/139)
 * [Make sure Words scoring is integrated properly](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/140)
+
+# Calvin Brooks
+
+## [User Story 22](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/54)
+* [Implement Function To Display Training Sessions](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/145)
+* [Implement Function to Save User Scores to Database](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/143)
+* [Implement Function To Get User Scores From Database](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/144)
+
+## [User Story 23](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/56)
+* [Implement Function To Display Training Session Of Others](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/146)
+* [Implement Function to Save User Scores to Database](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/143)
+* [Implement Function To Get User Scores From Database](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/issues/144)
