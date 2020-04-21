@@ -77,8 +77,11 @@ Since our system has many sub-systems, we could easily convert our project to a 
 
 # Code Review
 
-* Ervin Colston - https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/pull/141
-* Calvin Brooks - https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/pull/150
-  - https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/pull/141
+* Ervin Colston: 
+https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/pull/141
+
+* Calvin Brooks: 
+https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/pull/150
+https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/pull/141
 
 
