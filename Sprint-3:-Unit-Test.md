@@ -13,3 +13,15 @@
 ## Making sure that the scoring function returns each value that it's supposed to
 
 ![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/Ervin_unittest/Sprint%203%20Unit%20Tests/unit3.PNG)
+
+# Calvin Brooks
+
+* All Unit Test Code: https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/tree/Calvin/Sprint%203/Unit%20Tests
+
+## Making sure that users are added and deleted
+
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/Wiki%20Pics/userMasterDAOTest.PNG)
+
+## Making sure that scores are saved and retrieved for training session
+
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/Wiki%20Pics/scoreUnitTest.PNG)
