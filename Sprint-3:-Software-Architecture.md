@@ -6,7 +6,7 @@
 
 ## Activity Diagram
 
-
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/Wiki%20Pics/Sprint%203%20Activity%20Diagram.jpg)
 
 # Code Review
 
