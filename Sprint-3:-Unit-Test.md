@@ -44,7 +44,7 @@
 
 # Christine Thomas
 
-* ![All Unit Test Code](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/Christine_unittest/Sprint3UnitTest/MenuSystemTest.java)
+* All Unit Test Code: https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/Christine_unittest/Sprint3UnitTest/MenuSystemTest.java
 
 ## Testing High Custom Word Count and the Timer
 
