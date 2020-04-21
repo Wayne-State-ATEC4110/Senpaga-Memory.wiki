@@ -32,7 +32,7 @@
 
 ## Make sure choosing leaderboard to view works correctly
 
-![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/Logan_unittest/Logan%20Sprint%203/Sprint3UnitTest.png)
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/Logan_unittest/Logan%20Sprint%203/Sprint3Test1.png)
 
 ## Making sure printing the leaderboard works correctly
 
