@@ -25,3 +25,19 @@
 ## Making sure that scores are saved and retrieved for training session
 
 ![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/Wiki%20Pics/scoreUnitTest.PNG)
+
+# Logan Jackson
+
+* All Unit Test Code: https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/Logan_unittest/Logan%20Sprint%203/LeaderboardsTest.java
+
+## Make sure choosing leaderboard to view works correctly
+
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/Logan_unittest/Logan%20Sprint%203/Sprint3UnitTest.png)
+
+## Making sure printing the leaderboard works correctly
+
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/Logan_unittest/Logan%20Sprint%203/Sprint3UnitTest.png)
+
+## Making sure the leaderboard loads the correct leaderboard
+
+![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/Logan_unittest/Logan%20Sprint%203/Sprint3UnitTest.png)
