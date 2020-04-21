@@ -16,7 +16,7 @@
 | As a user, I want to be able to see how much time I took. | 9 Story Points |
 | As a user, I want to be able to play in an untimed setting. | 8 Story Points |
 | As a user, I want to be able to see my score. | 8 Story Points |
-| As a user, I to be able to play using a broad range of mixed-language words. | 6 Story Points |
+| As a user, I want to be able to play using a broad range of mixed-language words. | 6 Story Points |
 
 # Ervin Colston
 
