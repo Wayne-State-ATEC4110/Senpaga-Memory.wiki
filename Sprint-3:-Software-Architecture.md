@@ -1,8 +1,12 @@
 # Section 1 - Software Architecture Design
 
-Software Architecture Diagram
+## Software Architecture Diagram
 
 ![](https://github.com/Wayne-State-ATEC4110/Senpaga-Memory/blob/master/Wiki%20Pics/Pipe%20Sprint%203.jpg)
+
+## Activity Diagram
+
+
 
 # Code Review
 
